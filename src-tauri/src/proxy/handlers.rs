@@ -1221,7 +1221,7 @@ pub async fn handle_responses_websocket() -> (StatusCode, Json<Value>) {
             "error": {
                 "type": "invalid_request_error",
                 "code": "websocket_not_supported",
-                "message": "CC Switch local routing does not support Responses over WebSocket; use HTTP",
+                "message": "Cow Switch local routing does not support Responses over WebSocket; use HTTP",
             }
         })),
     )
@@ -3161,7 +3161,7 @@ fn codex_proxy_error_json(
             concat!(
                 "Upstream provider rejected the request with HTTP 413 (Payload Too Large). ",
                 "The request body exceeds the upstream gateway's size limit; this is the ",
-                "provider's server-side limit, not a CC Switch limit. ",
+                "provider's server-side limit, not a Cow Switch limit. ",
                 "Provider: {provider}; model: {model}; endpoint: {endpoint}. ",
                 "To recover, shrink the request: run /compact, remove large pasted logs or ",
                 "inline images, or ask the provider to raise its request body limit ",
@@ -3182,7 +3182,7 @@ fn codex_proxy_error_json(
             .map(|status| format!("; upstream_status: HTTP {status}"))
             .unwrap_or_default();
         format!(
-            "CC Switch local proxy failed while handling Codex endpoint {endpoint}. Provider: {provider_name}; model: {request_model}{status_fragment}; cause: {cause}"
+            "Cow Switch local proxy failed while handling Codex endpoint {endpoint}. Provider: {provider_name}; model: {request_model}{status_fragment}; cause: {cause}"
         )
     };
 
@@ -5809,7 +5809,7 @@ data: {\"type\":\"response.output_item.done\",\"item\":{\"type\":\"message\"}}\n
         let body = codex_proxy_error_json("DeepSeek", "deepseek-chat", "/responses", &error);
 
         let message = body["error"]["message"].as_str().unwrap();
-        assert!(message.contains("CC Switch local proxy failed"));
+        assert!(message.contains("Cow Switch local proxy failed"));
         assert!(message.contains("DeepSeek"));
         assert!(message.contains("deepseek-chat"));
         assert!(message.contains("/responses"));
@@ -5854,7 +5854,7 @@ data: {\"type\":\"response.output_item.done\",\"item\":{\"type\":\"message\"}}\n
 
         let message = body["error"]["message"].as_str().unwrap();
         // 不再误导成「本地代理失败」
-        assert!(!message.contains("CC Switch local proxy failed"));
+        assert!(!message.contains("Cow Switch local proxy failed"));
         // 明确指向上游 + 体积超限 + 可操作指引
         assert!(message.contains("413"));
         assert!(message.to_lowercase().contains("upstream"));
@@ -8125,7 +8125,7 @@ mod stack_tests {
                 { "type": "message", "role": "developer", "content": [{ "type": "input_text", "text": "Repo rules" }] },
                 { "type": "message", "role": "user", "content": [{ "type": "input_text", "text": "Read README" }] },
                 { "type": "function_call", "call_id": call_id, "name": "read_file", "arguments": "{\"path\":\"README.md\"}" },
-                { "type": "function_call_output", "call_id": call_id, "output": "# CC Switch" },
+                { "type": "function_call_output", "call_id": call_id, "output": "# Cow Switch" },
                 { "type": "message", "role": "developer", "content": [{ "type": "input_text", "text": "<turn_budget>5000</turn_budget>" }] }
             ]
         });

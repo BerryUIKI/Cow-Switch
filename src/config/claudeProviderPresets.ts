@@ -419,7 +419,7 @@ export const providerPresets: ProviderPreset[] = [
     websiteUrl: "https://modelgo.ai",
     apiKeyUrl:
       "https://modelgo.ai/?utm_source=cc-switch&utm_medium=sponsorship&utm_content=app&campaign_id=cc-switch&ad_group_id=app",
-    // 官方 CC Switch 接入文档（modelgo.ai/docs/agents/cc-switch）：base 用根地址，
+    // 官方 Cow Switch 接入文档（modelgo.ai/docs/agents/cc-switch）：base 用根地址，
     // 不带 /v1。目录里 Claude ID 用点号（claude-sonnet-5.5，非 5-5），没有 Haiku
     // （modelgo.ai/models，2026-12-16），故四档全部写明、Haiku 指向 Sonnet
     settingsConfig: {
@@ -1195,7 +1195,7 @@ export const providerPresets: ProviderPreset[] = [
     websiteUrl: "https://alltokens.si",
     // 站点关闭了个人注册（/api/status 的 register_enabled=false），只能企业注册
     apiKeyUrl: "https://alltokens.si/enterprise-register",
-    // 官方 CC Switch 接入文档（alltokens.si/docs/cc-switch/configure）：Anthropic
+    // 官方 Cow Switch 接入文档（alltokens.si/docs/cc-switch/configure）：Anthropic
     // base 用站点根。目录里 Claude ID 用点号（claude-sonnet-5.5，非 5-5），没有
     // Haiku（alltokens.si/api/pricing，2026-10-19），故四档全部写明、Haiku 指向 Sonnet
     settingsConfig: {
@@ -3325,7 +3325,7 @@ export const providerPresets: ProviderPreset[] = [
     apiKeyUrl: "https://moark.com/dashboard/tokens",
     settingsConfig: {
       env: {
-        // 官方文档（CC Switch 快速配置）指定 Claude Code 走 Anthropic 原生入口
+        // 官方文档（Cow Switch 快速配置）指定 Claude Code 走 Anthropic 原生入口
         ANTHROPIC_BASE_URL: "https://moark.com/anthropic",
         ANTHROPIC_AUTH_TOKEN: "",
         ANTHROPIC_MODEL: "deepseek-v4.1-flash[1m]",

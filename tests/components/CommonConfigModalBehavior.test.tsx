@@ -88,7 +88,7 @@ describe("Common config modals", () => {
     const { rerender } = render(<CodexConfigEditor {...props} isOfficial />);
     expect(
       screen.getByText(
-        /codexConfig.managedRouteHint|官方供应商的路由字段由 CC Switch 自动生成/,
+        /codexConfig.managedRouteHint|官方供应商的路由字段由 Cow Switch 自动生成/,
       ),
     ).toBeInTheDocument();
     fireEvent.change(
@@ -101,7 +101,7 @@ describe("Common config modals", () => {
     rerender(<CodexConfigEditor {...props} isOfficial={false} />);
     expect(
       screen.queryByText(
-        /codexConfig.managedRouteHint|官方供应商的路由字段由 CC Switch 自动生成/,
+        /codexConfig.managedRouteHint|官方供应商的路由字段由 Cow Switch 自动生成/,
       ),
     ).not.toBeInTheDocument();
   });

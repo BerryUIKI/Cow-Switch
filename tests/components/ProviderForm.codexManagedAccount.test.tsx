@@ -337,7 +337,7 @@ describe("ProviderForm Codex Official managed account", () => {
       );
       expect(
         screen.queryAllByText(
-          /codexConfig.managedRouteHint|官方供应商的路由字段由 CC Switch 自动生成/,
+          /codexConfig.managedRouteHint|官方供应商的路由字段由 Cow Switch 自动生成/,
         ),
       ).toHaveLength(expected === "shows" ? 1 : 0);
     },

@@ -8,7 +8,7 @@ import {
 
 /**
  * One entry of CodeBuddy's `~/.codebuddy/models.json` `models` array.
- * See https://www.codebuddy.ai/docs/cli/models — the model `id` is the CC Switch
+ * See https://www.codebuddy.ai/docs/cli/models — the model `id` is the Cow Switch
  * provider key, so it is not stored here.
  */
 export interface CodebuddyModelConfig {
@@ -17,7 +17,7 @@ export interface CodebuddyModelConfig {
   url?: string;
   apiKey?: string;
   /**
-   * Not edited by the form: CC Switch only targets OpenAI Chat Completions (full
+   * Not edited by the form: Cow Switch only targets OpenAI Chat Completions (full
    * `/chat/completions` URL). Kept as-is when an existing entry carries it.
    */
   api?: string;

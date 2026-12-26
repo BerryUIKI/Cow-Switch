@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "CC Switch",
+  "productName": "Cow Switch",
   "version": "4.0.63",
   "identifier": "com.ccswitch.desktop",
   "build": {
@@ -35,12 +35,12 @@
     "active": true,
     "targets": "all",
     "createUpdaterArtifacts": true,
-    "publisher": "CC Switch",
+    "publisher": "Cow Switch",
     "homepage": "https://ccswitch.io",
     "copyright": "Copyright (c) 2025-2026 Jason Young",
     "category": "DeveloperTool",
     "shortDescription": "All-in-One Assistant for Claude Code, Codex, Gemini CLI & more AI coding tools",
-    "longDescription": "CC Switch is an All-in-One Assistant for Claude Code, Codex, Gemini CLI & more AI coding tools.",
+    "longDescription": "Cow Switch is an All-in-One Assistant for Claude Code, Codex, Gemini CLI & more AI coding tools.",
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",

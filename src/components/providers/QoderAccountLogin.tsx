@@ -42,7 +42,7 @@ interface QoderAccountLoginProps {
 /**
  * 授权中心的 Qoder 账号组（和其他服务同一套画法）：设置里选的那个版本（国际版 / 国内版各一套
  * 账号）。看状态只刷新已收录的号；Qoder 里登录了还没收录的号，用户点「收录」才收录。
- * 删除只从 CC Switch 移除，不替 Qoder 登出。
+ * 删除只从 Cow Switch 移除，不替 Qoder 登出。
  */
 export function QoderAccountLogin({
   edition,
